@@ -1,0 +1,290 @@
+{
+ "python": [
+  {
+   "title": "Python official tutorial",
+   "provider": "python.org",
+   "url": "https://docs.python.org/3/tutorial/",
+   "verify": false
+  },
+  {
+   "title": "CS50's Intro to Programming with Python",
+   "provider": "Harvard (free)",
+   "url": "https://cs50.harvard.edu/python/",
+   "verify": true
+  },
+  {
+   "title": "CodeWithHarry - Python (YouTube; search the channel name)",
+   "provider": "YouTube",
+   "url": null,
+   "verify": true
+  }
+ ],
+ "sql": [
+  {
+   "title": "Kaggle Learn - Intro to SQL",
+   "provider": "Kaggle",
+   "url": "https://www.kaggle.com/learn",
+   "verify": true
+  },
+  {
+   "title": "GeeksforGeeks tutorials",
+   "provider": "GeeksforGeeks",
+   "url": "https://www.geeksforgeeks.org/",
+   "verify": false
+  },
+  {
+   "title": "freeCodeCamp.org - SQL full course (YouTube; search the channel name)",
+   "provider": "YouTube",
+   "url": null,
+   "verify": true
+  }
+ ],
+ "dbms": [
+  {
+   "title": "Gate Smashers - DBMS playlist (YouTube; search the channel name)",
+   "provider": "YouTube",
+   "url": null,
+   "verify": true
+  },
+  {
+   "title": "NPTEL courses (search the subject)",
+   "provider": "NPTEL",
+   "url": "https://nptel.ac.in/",
+   "verify": false
+  },
+  {
+   "title": "GeeksforGeeks tutorials",
+   "provider": "GeeksforGeeks",
+   "url": "https://www.geeksforgeeks.org/",
+   "verify": false
+  }
+ ],
+ "operating systems": [
+  {
+   "title": "Gate Smashers - Operating Systems playlist (YouTube; search the channel name)",
+   "provider": "YouTube",
+   "url": null,
+   "verify": true
+  },
+  {
+   "title": "NPTEL courses (search the subject)",
+   "provider": "NPTEL",
+   "url": "https://nptel.ac.in/",
+   "verify": false
+  },
+  {
+   "title": "GeeksforGeeks tutorials",
+   "provider": "GeeksforGeeks",
+   "url": "https://www.geeksforgeeks.org/",
+   "verify": false
+  }
+ ],
+ "computer networks": [
+  {
+   "title": "Gate Smashers - Computer Networks playlist (YouTube; search the channel name)",
+   "provider": "YouTube",
+   "url": null,
+   "verify": true
+  },
+  {
+   "title": "NPTEL courses (search the subject)",
+   "provider": "NPTEL",
+   "url": "https://nptel.ac.in/",
+   "verify": false
+  },
+  {
+   "title": "GeeksforGeeks tutorials",
+   "provider": "GeeksforGeeks",
+   "url": "https://www.geeksforgeeks.org/",
+   "verify": false
+  }
+ ],
+ "data structures": [
+  {
+   "title": "Jenny's Lectures - Data Structures (YouTube; search the channel name)",
+   "provider": "YouTube",
+   "url": null,
+   "verify": true
+  },
+  {
+   "title": "GeeksforGeeks tutorials",
+   "provider": "GeeksforGeeks",
+   "url": "https://www.geeksforgeeks.org/",
+   "verify": false
+  },
+  {
+   "title": "roadmap.sh",
+   "provider": "roadmap.sh",
+   "url": "https://roadmap.sh/",
+   "verify": false
+  }
+ ],
+ "algorithms": [
+  {
+   "title": "Abdul Bari - Algorithms (YouTube; search the channel name)",
+   "provider": "YouTube",
+   "url": null,
+   "verify": true
+  },
+  {
+   "title": "GeeksforGeeks tutorials",
+   "provider": "GeeksforGeeks",
+   "url": "https://www.geeksforgeeks.org/",
+   "verify": false
+  },
+  {
+   "title": "NPTEL courses (search the subject)",
+   "provider": "NPTEL",
+   "url": "https://nptel.ac.in/",
+   "verify": false
+  }
+ ],
+ "oop": [
+  {
+   "title": "Apna College - OOP in Java/C++ (YouTube; search the channel name)",
+   "provider": "YouTube",
+   "url": null,
+   "verify": true
+  },
+  {
+   "title": "GeeksforGeeks tutorials",
+   "provider": "GeeksforGeeks",
+   "url": "https://www.geeksforgeeks.org/",
+   "verify": false
+  }
+ ],
+ "git": [
+  {
+   "title": "Pro Git book",
+   "provider": "git-scm.com",
+   "url": "https://git-scm.com/book/en/v2",
+   "verify": false
+  },
+  {
+   "title": "freeCodeCamp.org - Git and GitHub (YouTube; search the channel name)",
+   "provider": "YouTube",
+   "url": null,
+   "verify": true
+  }
+ ],
+ "javascript": [
+  {
+   "title": "MDN Learn Web Development",
+   "provider": "MDN",
+   "url": "https://developer.mozilla.org/en-US/docs/Learn",
+   "verify": false
+  },
+  {
+   "title": "freeCodeCamp learning curriculum",
+   "provider": "freeCodeCamp",
+   "url": "https://www.freecodecamp.org/learn/",
+   "verify": false
+  }
+ ],
+ "react": [
+  {
+   "title": "React official learn",
+   "provider": "react.dev",
+   "url": "https://react.dev/learn",
+   "verify": false
+  },
+  {
+   "title": "freeCodeCamp learning curriculum",
+   "provider": "freeCodeCamp",
+   "url": "https://www.freecodecamp.org/learn/",
+   "verify": false
+  }
+ ],
+ "html": [
+  {
+   "title": "MDN Learn Web Development",
+   "provider": "MDN",
+   "url": "https://developer.mozilla.org/en-US/docs/Learn",
+   "verify": false
+  },
+  {
+   "title": "freeCodeCamp learning curriculum",
+   "provider": "freeCodeCamp",
+   "url": "https://www.freecodecamp.org/learn/",
+   "verify": false
+  }
+ ],
+ "docker": [
+  {
+   "title": "Docker get started",
+   "provider": "docker.com",
+   "url": "https://docs.docker.com/get-started/",
+   "verify": false
+  }
+ ],
+ "machine learning": [
+  {
+   "title": "Machine Learning Specialization (Coursera, audit for free)",
+   "provider": "Coursera",
+   "url": "https://www.coursera.org/learn/machine-learning",
+   "verify": true
+  },
+  {
+   "title": "Kaggle Learn",
+   "provider": "Kaggle",
+   "url": "https://www.kaggle.com/learn",
+   "verify": true
+  },
+  {
+   "title": "StatQuest with Josh Starmer - ML basics (YouTube; search the channel name)",
+   "provider": "YouTube",
+   "url": null,
+   "verify": true
+  }
+ ],
+ "statistics": [
+  {
+   "title": "StatQuest with Josh Starmer - Statistics (YouTube; search the channel name)",
+   "provider": "YouTube",
+   "url": null,
+   "verify": true
+  },
+  {
+   "title": "NPTEL courses (search the subject)",
+   "provider": "NPTEL",
+   "url": "https://nptel.ac.in/",
+   "verify": false
+  }
+ ],
+ "pandas": [
+  {
+   "title": "Kaggle Learn - Pandas",
+   "provider": "Kaggle",
+   "url": "https://www.kaggle.com/learn",
+   "verify": true
+  }
+ ],
+ "java": [
+  {
+   "title": "Apna College - Java (YouTube; search the channel name)",
+   "provider": "YouTube",
+   "url": null,
+   "verify": true
+  },
+  {
+   "title": "GeeksforGeeks tutorials",
+   "provider": "GeeksforGeeks",
+   "url": "https://www.geeksforgeeks.org/",
+   "verify": false
+  }
+ ],
+ "c++": [
+  {
+   "title": "Jenny's Lectures - C++ (YouTube; search the channel name)",
+   "provider": "YouTube",
+   "url": null,
+   "verify": true
+  },
+  {
+   "title": "GeeksforGeeks tutorials",
+   "provider": "GeeksforGeeks",
+   "url": "https://www.geeksforgeeks.org/",
+   "verify": false
+  }
+ ]
+}

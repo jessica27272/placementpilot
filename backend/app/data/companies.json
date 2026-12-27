@@ -1,0 +1,84 @@
+{
+ "TCS": {
+  "focus": [
+   "oop",
+   "dbms",
+   "dsa"
+  ],
+  "note": "SAMPLE focus list curated by the team from general interview experiences - verify against recent candidate reports."
+ },
+ "Infosys": {
+  "focus": [
+   "dsa",
+   "dbms",
+   "oop"
+  ],
+  "note": "SAMPLE focus list curated by the team from general interview experiences - verify against recent candidate reports."
+ },
+ "Wipro": {
+  "focus": [
+   "oop",
+   "dbms",
+   "os"
+  ],
+  "note": "SAMPLE focus list curated by the team from general interview experiences - verify against recent candidate reports."
+ },
+ "Accenture": {
+  "focus": [
+   "cn",
+   "dbms",
+   "oop"
+  ],
+  "note": "SAMPLE focus list curated by the team from general interview experiences - verify against recent candidate reports."
+ },
+ "Cognizant": {
+  "focus": [
+   "oop",
+   "dbms",
+   "dsa"
+  ],
+  "note": "SAMPLE focus list curated by the team from general interview experiences - verify against recent candidate reports."
+ },
+ "Capgemini": {
+  "focus": [
+   "os",
+   "cn",
+   "dbms"
+  ],
+  "note": "SAMPLE focus list curated by the team from general interview experiences - verify against recent candidate reports."
+ },
+ "Amazon": {
+  "focus": [
+   "dsa",
+   "coding",
+   "os"
+  ],
+  "note": "SAMPLE focus list curated by the team from general interview experiences - verify against recent candidate reports."
+ },
+ "Google": {
+  "focus": [
+   "dsa",
+   "coding",
+   "os",
+   "cn"
+  ],
+  "note": "SAMPLE focus list curated by the team from general interview experiences - verify against recent candidate reports."
+ },
+ "Microsoft": {
+  "focus": [
+   "dsa",
+   "coding",
+   "oop"
+  ],
+  "note": "SAMPLE focus list curated by the team from general interview experiences - verify against recent candidate reports."
+ },
+ "Flipkart": {
+  "focus": [
+   "dsa",
+   "dbms",
+   "coding",
+   "os"
+  ],
+  "note": "SAMPLE focus list curated by the team from general interview experiences - verify against recent candidate reports."
+ }
+}

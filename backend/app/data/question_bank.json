@@ -1,0 +1,487 @@
+[
+ {
+  "id": "dbms-norm-1",
+  "topic": "dbms normalization",
+  "type": "tech",
+  "subject": "dbms",
+  "difficulty": "easy",
+  "question": "What is normalization in DBMS and why do we need it?",
+  "keywords": [
+   "redundancy",
+   "anomal",
+   "1nf",
+   "2nf",
+   "3nf",
+   "dependency"
+  ]
+ },
+ {
+  "id": "dbms-norm-2",
+  "topic": "dbms normalization",
+  "type": "tech",
+  "subject": "dbms",
+  "difficulty": "hard",
+  "question": "Explain BCNF and how it differs from 3NF with an example.",
+  "keywords": [
+   "bcnf",
+   "3nf",
+   "candidate key",
+   "determinant",
+   "dependency"
+  ]
+ },
+ {
+  "id": "dbms-acid-1",
+  "topic": "dbms transactions",
+  "type": "tech",
+  "subject": "dbms",
+  "difficulty": "medium",
+  "question": "Explain the ACID properties with an example.",
+  "keywords": [
+   "atomic",
+   "consistenc",
+   "isolation",
+   "durab",
+   "transaction"
+  ]
+ },
+ {
+  "id": "dbms-index-1",
+  "topic": "dbms indexing",
+  "type": "tech",
+  "subject": "dbms",
+  "difficulty": "medium",
+  "question": "What is an index? When can an index hurt performance?",
+  "keywords": [
+   "b-tree",
+   "lookup",
+   "write",
+   "insert",
+   "overhead",
+   "search"
+  ]
+ },
+ {
+  "id": "dbms-join-1",
+  "topic": "dbms joins",
+  "type": "tech",
+  "subject": "dbms",
+  "difficulty": "easy",
+  "question": "What is the difference between INNER JOIN and LEFT JOIN?",
+  "keywords": [
+   "inner",
+   "left",
+   "null",
+   "match",
+   "rows"
+  ]
+ },
+ {
+  "id": "os-pt-1",
+  "topic": "os process and thread",
+  "type": "tech",
+  "subject": "os",
+  "difficulty": "easy",
+  "question": "What is the difference between a process and a thread?",
+  "keywords": [
+   "memory",
+   "address space",
+   "context switch",
+   "shared",
+   "lightweight"
+  ]
+ },
+ {
+  "id": "os-dead-1",
+  "topic": "os deadlock",
+  "type": "tech",
+  "subject": "os",
+  "difficulty": "medium",
+  "question": "What is a deadlock? State the four necessary conditions.",
+  "keywords": [
+   "mutual exclusion",
+   "hold and wait",
+   "no preemption",
+   "circular wait"
+  ]
+ },
+ {
+  "id": "os-sched-1",
+  "topic": "os scheduling",
+  "type": "tech",
+  "subject": "os",
+  "difficulty": "medium",
+  "question": "Compare FCFS, SJF and Round Robin scheduling.",
+  "keywords": [
+   "starvation",
+   "quantum",
+   "preempt",
+   "waiting time",
+   "convoy"
+  ]
+ },
+ {
+  "id": "os-page-1",
+  "topic": "os paging",
+  "type": "tech",
+  "subject": "os",
+  "difficulty": "hard",
+  "question": "Explain paging and page replacement algorithms.",
+  "keywords": [
+   "page table",
+   "frame",
+   "lru",
+   "fifo",
+   "page fault",
+   "thrashing"
+  ]
+ },
+ {
+  "id": "cn-osi-1",
+  "topic": "cn osi model",
+  "type": "tech",
+  "subject": "cn",
+  "difficulty": "easy",
+  "question": "Explain the OSI model layers briefly.",
+  "keywords": [
+   "physical",
+   "data link",
+   "network",
+   "transport",
+   "session",
+   "presentation",
+   "application"
+  ]
+ },
+ {
+  "id": "cn-tcp-1",
+  "topic": "cn tcp vs udp",
+  "type": "tech",
+  "subject": "cn",
+  "difficulty": "easy",
+  "question": "What is the difference between TCP and UDP?",
+  "keywords": [
+   "reliable",
+   "connection",
+   "handshake",
+   "faster",
+   "order"
+  ]
+ },
+ {
+  "id": "cn-url-1",
+  "topic": "cn http and dns",
+  "type": "tech",
+  "subject": "cn",
+  "difficulty": "medium",
+  "question": "What happens when you type a URL in the browser and press Enter?",
+  "keywords": [
+   "dns",
+   "tcp",
+   "http",
+   "server",
+   "render",
+   "ip"
+  ]
+ },
+ {
+  "id": "dsa-ll-1",
+  "topic": "dsa arrays and linked lists",
+  "type": "tech",
+  "subject": "dsa",
+  "difficulty": "easy",
+  "question": "Compare arrays and linked lists.",
+  "keywords": [
+   "contiguous",
+   "pointer",
+   "insertion",
+   "random access",
+   "memory"
+  ]
+ },
+ {
+  "id": "dsa-hash-1",
+  "topic": "dsa hashing",
+  "type": "tech",
+  "subject": "dsa",
+  "difficulty": "medium",
+  "question": "How does a hash map work and how are collisions handled?",
+  "keywords": [
+   "hash function",
+   "collision",
+   "chaining",
+   "open addressing",
+   "o(1)",
+   "bucket"
+  ]
+ },
+ {
+  "id": "dsa-bs-1",
+  "topic": "dsa binary search",
+  "type": "tech",
+  "subject": "dsa",
+  "difficulty": "easy",
+  "question": "Explain binary search and its time complexity.",
+  "keywords": [
+   "sorted",
+   "mid",
+   "o(log n)",
+   "half",
+   "low",
+   "high"
+  ]
+ },
+ {
+  "id": "dsa-graph-1",
+  "topic": "dsa graph traversal",
+  "type": "tech",
+  "subject": "dsa",
+  "difficulty": "medium",
+  "question": "Explain BFS vs DFS and when to use each.",
+  "keywords": [
+   "queue",
+   "stack",
+   "visited",
+   "level",
+   "shortest",
+   "recursion"
+  ]
+ },
+ {
+  "id": "dsa-dp-1",
+  "topic": "dsa dynamic programming",
+  "type": "tech",
+  "subject": "dsa",
+  "difficulty": "hard",
+  "question": "Explain dynamic programming. Memoization vs tabulation?",
+  "keywords": [
+   "overlapping",
+   "optimal substructure",
+   "memoization",
+   "tabulation",
+   "subproblem"
+  ]
+ },
+ {
+  "id": "oop-pillars-1",
+  "topic": "oop pillars",
+  "type": "tech",
+  "subject": "oop",
+  "difficulty": "easy",
+  "question": "Explain the four pillars of OOP with examples.",
+  "keywords": [
+   "encapsulation",
+   "inheritance",
+   "polymorphism",
+   "abstraction"
+  ]
+ },
+ {
+  "id": "oop-over-1",
+  "topic": "oop overloading and overriding",
+  "type": "tech",
+  "subject": "oop",
+  "difficulty": "medium",
+  "question": "Difference between method overloading and overriding?",
+  "keywords": [
+   "compile",
+   "runtime",
+   "signature",
+   "parameters",
+   "virtual"
+  ]
+ },
+ {
+  "id": "oop-abs-1",
+  "topic": "oop abstract class vs interface",
+  "type": "tech",
+  "subject": "oop",
+  "difficulty": "medium",
+  "question": "Abstract class vs interface - when do you use which?",
+  "keywords": [
+   "abstract class",
+   "interface",
+   "multiple inheritance",
+   "implement",
+   "default"
+  ]
+ },
+ {
+  "id": "code-ll-1",
+  "topic": "dsa linked list",
+  "type": "coding",
+  "subject": "coding",
+  "difficulty": "easy",
+  "question": "Reverse a singly linked list. Explain your approach and complexity.",
+  "keywords": [
+   "prev",
+   "next",
+   "pointer",
+   "o(n)",
+   "iterative"
+  ]
+ },
+ {
+  "id": "code-2sum-1",
+  "topic": "dsa hashing",
+  "type": "coding",
+  "subject": "coding",
+  "difficulty": "medium",
+  "question": "Two Sum: find two numbers adding to a target. Give the optimal approach.",
+  "keywords": [
+   "hash",
+   "complement",
+   "o(n)",
+   "index",
+   "brute force"
+  ]
+ },
+ {
+  "id": "code-paren-1",
+  "topic": "dsa stack",
+  "type": "coding",
+  "subject": "coding",
+  "difficulty": "medium",
+  "question": "Check if a string of brackets is balanced. Explain approach.",
+  "keywords": [
+   "stack",
+   "push",
+   "pop",
+   "match",
+   "o(n)"
+  ]
+ },
+ {
+  "id": "code-pal-1",
+  "topic": "dsa strings",
+  "type": "coding",
+  "subject": "coding",
+  "difficulty": "easy",
+  "question": "Check if a string is a palindrome ignoring case and punctuation.",
+  "keywords": [
+   "two pointer",
+   "reverse",
+   "o(n)",
+   "case",
+   "alphanumeric"
+  ]
+ },
+ {
+  "id": "hr-intro-1",
+  "topic": "hr introduction",
+  "type": "hr",
+  "subject": "hr",
+  "difficulty": "easy",
+  "question": "Tell me about yourself.",
+  "keywords": [
+   "education",
+   "project",
+   "skill",
+   "goal"
+  ]
+ },
+ {
+  "id": "hr-why-1",
+  "topic": "hr motivation",
+  "type": "hr",
+  "subject": "hr",
+  "difficulty": "medium",
+  "question": "Why do you want to join our company and this role?",
+  "keywords": [
+   "company",
+   "role",
+   "skill",
+   "learn",
+   "growth"
+  ]
+ },
+ {
+  "id": "hr-sw-1",
+  "topic": "hr strengths and weaknesses",
+  "type": "hr",
+  "subject": "hr",
+  "difficulty": "medium",
+  "question": "What are your strengths and weaknesses?",
+  "keywords": [
+   "strength",
+   "weakness",
+   "improv",
+   "example"
+  ]
+ },
+ {
+  "id": "hr-5y-1",
+  "topic": "hr career goals",
+  "type": "hr",
+  "subject": "hr",
+  "difficulty": "hard",
+  "question": "Where do you see yourself in five years?",
+  "keywords": [
+   "learn",
+   "grow",
+   "role",
+   "team",
+   "goal"
+  ]
+ },
+ {
+  "id": "beh-conf-1",
+  "topic": "behavioral conflict",
+  "type": "behavioral",
+  "subject": "behavioral",
+  "difficulty": "medium",
+  "question": "Tell me about a time you disagreed with a teammate. What did you do?",
+  "keywords": [
+   "situation",
+   "task",
+   "action",
+   "result",
+   "team"
+  ]
+ },
+ {
+  "id": "beh-fail-1",
+  "topic": "behavioral failure",
+  "type": "behavioral",
+  "subject": "behavioral",
+  "difficulty": "medium",
+  "question": "Describe a mistake or failure and what you learned.",
+  "keywords": [
+   "mistake",
+   "learn",
+   "action",
+   "result",
+   "improv"
+  ]
+ },
+ {
+  "id": "beh-dead-1",
+  "topic": "behavioral deadline",
+  "type": "behavioral",
+  "subject": "behavioral",
+  "difficulty": "medium",
+  "question": "Tell me about a time you had a tight deadline.",
+  "keywords": [
+   "priorit",
+   "plan",
+   "deadline",
+   "communicat",
+   "result"
+  ]
+ },
+ {
+  "id": "beh-lead-1",
+  "topic": "behavioral leadership",
+  "type": "behavioral",
+  "subject": "behavioral",
+  "difficulty": "hard",
+  "question": "Describe a time you led a team or project.",
+  "keywords": [
+   "lead",
+   "team",
+   "decision",
+   "outcome",
+   "motivat"
+  ]
+ }
+]

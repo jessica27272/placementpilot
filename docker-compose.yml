@@ -1,0 +1,46 @@
+# Everything runs locally and free: Postgres, Ollama (LLM), backend (FastAPI + embedded ChromaDB), frontend.
+# ChromaDB runs INSIDE the backend with a persistent volume (no separate server -> no client/server version mismatch).
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: pp
+      POSTGRES_PASSWORD: pp
+      POSTGRES_DB: placementpilot
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pp -d placementpilot"]
+      interval: 5s
+      retries: 10
+
+  # Optional: only used with `docker compose --profile docker-ollama up` (CPU only, slow on Mac).
+  # Default = the free Ollama desktop app on your computer (uses the Apple GPU, many times faster).
+  ollama:
+    image: ollama/ollama:latest
+    profiles: ["docker-ollama"]
+    ports: ["11434:11434"]
+    volumes: [ollama:/root/.ollama]
+
+  backend:
+    build: ./backend
+    env_file: .env
+    environment:
+      PYTHONPATH: /app
+      DATABASE_URL: postgresql+psycopg2://pp:pp@postgres:5432/placementpilot
+      OLLAMA_URL: ${OLLAMA_URL:-http://host.docker.internal:11434}
+      UPLOAD_DIR: /data/uploads
+      CHROMA_PATH: /data/chroma
+    depends_on:
+      postgres: { condition: service_healthy }
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    ports: ["8000:8000"]
+    volumes: [chroma:/data/chroma, hfcache:/root/.cache/huggingface, uploads:/data/uploads]
+
+  frontend:
+    build: ./frontend
+    environment:
+      VITE_API_URL: http://localhost:8000
+    ports: ["5173:5173"]
+    depends_on: [backend]
+
+volumes: { pgdata: {}, ollama: {}, chroma: {}, hfcache: {}, uploads: {} }
